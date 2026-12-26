@@ -14,7 +14,7 @@ With one of my current projects, **[Goodput](https://github.com/cletusabumah/goo
 I move pieces on [Chess.com](https://www.chess.com/member/cletusabumah), and rapid is my favorite format. Challenge me anytime.
 
 ## _Contact_
-I am glad to chat and/or collaborate. You can reach me on [LinkedIn](https://www.linkedin.com/in/cletusabumah/) or via [Email](cletusabumah@gmail.com).
+I am glad to chat and/or collaborate. You can reach me on [LinkedIn](https://www.linkedin.com/in/cletusabumah/) or via [Email](mailto:cletusabumah@gmail.com).
 
 
 
